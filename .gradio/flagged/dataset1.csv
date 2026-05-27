@@ -1,0 +1,6 @@
+Upload Resume PDF,Paste Job Description,Resume Match Score,Extracted Skills,Missing Skills,timestamp
+.gradio\flagged\Upload Resume PDF\c5b775b953f5774fbdb2\bhavana_resume1_compressed.pdf,"'Looking for a Data Analyst skilled in Python,
+SQL, Tableau, Excel, Power BI,
+machine learning, pandas, numpy,
+and data visualization.",27.06%,"html, seaborn, data analysis, numpy, pytorch, sql, git, python, machine learning, javascript, power bi, matplotlib","tableau, excel",2026-05-24 07:48:23.152967
+.gradio\flagged\Upload Resume PDF\94c990f4567f51ff04ea\bhavana_resume1_compressed.pdf,"Looking for a Data Analyst skilled in Python, SQL, Tableau, Excel, Power BI, machine learning, pandas, and numpy.",23.08%,"data analysis, python, numpy, git, sql, machine learning, html, matplotlib, seaborn, javascript, pytorch, power bi","tableau, excel",2026-05-27 10:25:43.275597
